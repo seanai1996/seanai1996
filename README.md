@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Sean 👋
 
-<!--
-**seanai1996/seanai1996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Founder of [aiomniu](https://aiomniu.top) — an       
+  AI-powered platform connecting project owners with   
+  vetted developers.
 
-Here are some ideas to get you started:
+  - 🔗 [aiomniu.top](https://aiomniu.top) — Post your  
+  project, find the right developer
+  - 💡 AI Development · Web · Mobile · E-Commerce ·    
+  Mini Programs
+  - 🌍 Bilingual: English + 中文
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ---
+
+  **Find developers by skill:**
+  [Web Developers](https://aiomniu.top/en/hire/web-deve  loper) ·
+  [AI
+  Developers](https://aiomniu.top/en/hire/ai-developer)   ·
+  [Full-Stack](https://aiomniu.top/en/hire/fullstack-de  veloper) ·
+  [React Developers](https://aiomniu.top/en/hire/react-  developer)
+
+  **Platform comparisons:**
+  [Upwork Alternative](https://aiomniu.top/en/alternati  ves/upwork) ·
+  [Fiverr Alternative](https://aiomniu.top/en/alternati  ves/fiverr) ·
+  [Best Freelance Platforms](https://aiomniu.top/en/alt  ernatives/best-freelance-platforms)
